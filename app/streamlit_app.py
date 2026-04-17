@@ -102,6 +102,8 @@ def init_state() -> None:
         st.session_state.message = ""
     if "missing_fields" not in st.session_state:
         st.session_state.missing_fields = []
+    if "pending_widget_sync" not in st.session_state:
+        st.session_state.pending_widget_sync = True
 
 
 def reset_state() -> None:
@@ -113,6 +115,7 @@ def reset_state() -> None:
     st.session_state.status = ""
     st.session_state.message = ""
     st.session_state.missing_fields = []
+    st.session_state.pending_widget_sync = True
     for field_name in FIELD_ORDER:
         widget_key = f"widget_{field_name}"
         if widget_key in st.session_state:
@@ -145,9 +148,13 @@ def apply_query_result(result: dict) -> None:
     apply_extracted_features(extracted)
     st.session_state.predicted_price = result.get("predicted_price")
     st.session_state.interpretation = result.get("interpretation") or ""
+    st.session_state.pending_widget_sync = True
 
 
 def sync_widget_state_from_form_data() -> None:
+    if not st.session_state.pending_widget_sync:
+        return
+
     for field_name in FIELD_ORDER:
         widget_key = f"widget_{field_name}"
         value = st.session_state.form_data[field_name]
@@ -156,6 +163,8 @@ def sync_widget_state_from_form_data() -> None:
             st.session_state[widget_key] = "" if value is None else str(value)
         else:
             st.session_state[widget_key] = "Select an option" if value is None else value
+
+    st.session_state.pending_widget_sync = False
 
 
 def mark_field_as_user_entered(field_name: str) -> None:

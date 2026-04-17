@@ -240,7 +240,7 @@ The form options and numeric ranges are derived from the schema constraints, not
 
 ## Deliverables
 FastAPI deployment URL: https://houseprices-production-ff8d.up.railway.app
-Streamlit deployment URL: 
-Colab Notebook URL: 
+Streamlit deployment URL: https://loyal-creativity-production-816e.up.railway.app/
+Colab Notebook URL:  https://colab.research.google.com/drive/1kioej56m_Smsbyp9PeKBcJfpd5hFKihH?usp=sharing
 
 
