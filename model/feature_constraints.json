@@ -1,0 +1,99 @@
+{
+  "OverallQual": {
+    "type": "numerical",
+    "min": 1.0,
+    "max": 10.0
+  },
+  "GrLivArea": {
+    "type": "numerical",
+    "min": 334.0,
+    "max": 5642.0
+  },
+  "GarageCars": {
+    "type": "numerical",
+    "min": 0.0,
+    "max": 4.0
+  },
+  "1stFlrSF": {
+    "type": "numerical",
+    "min": 334.0,
+    "max": 4692.0
+  },
+  "YearBuilt": {
+    "type": "numerical",
+    "min": 1872.0,
+    "max": 2010.0
+  },
+  "FullBath": {
+    "type": "numerical",
+    "min": 0.0,
+    "max": 3.0
+  },
+  "TotRmsAbvGrd": {
+    "type": "numerical",
+    "min": 2.0,
+    "max": 14.0
+  },
+  "YearRemodAdd": {
+    "type": "numerical",
+    "min": 1950.0,
+    "max": 2010.0
+  },
+  "Neighborhood": {
+    "type": "categorical",
+    "values": [
+      "Blmngtn",
+      "Blueste",
+      "BrDale",
+      "BrkSide",
+      "ClearCr",
+      "CollgCr",
+      "Crawfor",
+      "Edwards",
+      "Gilbert",
+      "IDOTRR",
+      "MeadowV",
+      "Mitchel",
+      "NAmes",
+      "NPkVill",
+      "NWAmes",
+      "NoRidge",
+      "NridgHt",
+      "OldTown",
+      "SWISU",
+      "Sawyer",
+      "SawyerW",
+      "Somerst",
+      "StoneBr",
+      "Timber",
+      "Veenker"
+    ]
+  },
+  "ExterQual": {
+    "type": "categorical",
+    "values": [
+      "Ex",
+      "Fa",
+      "Gd",
+      "TA"
+    ]
+  },
+  "KitchenQual": {
+    "type": "categorical",
+    "values": [
+      "Ex",
+      "Fa",
+      "Gd",
+      "TA"
+    ]
+  },
+  "BsmtQual": {
+    "type": "categorical",
+    "values": [
+      "Ex",
+      "Fa",
+      "Gd",
+      "TA"
+    ]
+  }
+}

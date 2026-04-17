@@ -1,0 +1,9 @@
+{
+  "SalePrice_mean": 179921.78652968036,
+  "SalePrice_median": 164945.0,
+  "SalePrice_min": 34900.0,
+  "SalePrice_max": 625000.0,
+  "SalePrice_std": 75389.3939397168,
+  "SalePrice_q1": 129000.0,
+  "SalePrice_q3": 213625.0
+}

@@ -1,0 +1,6 @@
+{"id":"explicit_basic","input":"A house in Gilbert built in 2005 with 2 full baths and a 2-car garage.","expected":{"Neighborhood":"Gilbert","YearBuilt":2005,"FullBath":2,"GarageCars":2}}
+{"id":"quality_and_area","input":"A modern 2200 sqft house in Sawyer with 1100 sqft on the first floor and excellent kitchen quality.","expected":{"GrLivArea":2200,"FirstFlrSF":1100,"Neighborhood":"Sawyer","KitchenQual":"Ex"}}
+{"id":"rooms_and_quality_inference","input":"A house with 2 rooms and a great kitchen and basement.","expected":{"TotRmsAbvGrd":2,"KitchenQual":"Gd","BsmtQual":"Gd"}}
+{"id":"mixed_clear_and_unclear","input":"A house in NAmes with good exterior quality, recently remodeled, and 8 rooms above grade.","expected":{"Neighborhood":"NAmes","ExterQual":"Gd","TotRmsAbvGrd":8}}
+{"id":"noisy_prompt","input":"We love this charming place. It has 2 garages, maybe 3, a beautiful basement, and was updated at some point.","expected":{}}
+{"id":"partial_numeric_and_selective_quality","input":"A CollgCr home with 2500 sqft living area and a very good kitchen.","expected":{"Neighborhood":"CollgCr","GrLivArea":2500,"KitchenQual":"Gd"}}
