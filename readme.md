@@ -238,37 +238,9 @@ The Streamlit app is built around the same one-route workflow:
 
 The form options and numeric ranges are derived from the schema constraints, not hardcoded separately.
 
-## Model Details
-
-The price prediction model is loaded from:
-
-- `model/best_pipeline.joblib`
-
-Prediction is handled by:
-
-- `services/model.py`
-
-The saved object is a scikit-learn pipeline, so preprocessing and prediction are performed together in one artifact.
-
-## Evaluation
-
-Prompt evaluation cases are stored in:
-
-- `prompts/house_feature_extraction/eval_cases.jsonl`
-
-The evaluation script is:
-
-- `scripts/evaluate_extraction_prompts.py`
-
-It compares extraction prompt versions and writes logs into:
-
-- `prompt_logs/`
-
-## Notes
-
-- categorical and numeric constraints are centralized in `model/feature_constraints.json`
-- the backend builds a Gemini JSON schema from those constraints for extraction
-- extracted values are validated before prediction
-- if required fields are still missing, the API returns `needs_user_input` instead of forcing a prediction
+## Deliverables
+FastAPI deployment URL: https://houseprices-production-ff8d.up.railway.app
+Streamlit deployment URL: 
+Colab Notebook URL: 
 
 
